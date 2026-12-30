@@ -18,7 +18,7 @@ jobs:
     - name: Generate Sitemap
       uses: cicirello/generate-sitemap@v1  # Fixed: Changed 'url' to 'uses'
       with:
-        base-url-path: https://0cmlabs.com/
+        base-url-path: https://zcmlabs.in/
 
     - name: Commit and push sitemap
       run: |

@@ -1,0 +1,44 @@
+# BEGIN DRISHTI local development
+/drishti-local/
+/for_agent/
+/DRISHTI_Band_Codex*.zip
+/AGENTS.md
+/AGENTS.override.md
+/.codex/
+/.agents/
+/skills/
+/plans/
+/internal/
+/reference/
+/plan.md
+/PROGRESS.md
+/QA.md
+/AGENT-INSTRUCTIONS.md
+/01-DESIGN.md
+/02-MEDIA.md
+/03-INTEREST.md
+.env
+.env.*
+*.pem
+*.key
+# END DRISHTI local development
+
+# Local tools and generated previews
+node_modules/
+/package.json
+/package-lock.json
+/.playwright/
+/playwright-report/
+/test-results/
+/preview/
+/evidence/
+__pycache__/
+*.py[cod]
+*.log
+
+# Editor and system files
+.vscode/
+.idea/
+.DS_Store
+Thumbs.db
+Desktop.ini

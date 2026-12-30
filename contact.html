@@ -1,369 +1,59 @@
-<!DOCTYPE html>
+<!doctype html>
 <html lang="en">
 <head>
-  <meta charset="UTF-8">
-  <meta name="viewport" content="width=device-width, initial-scale=1.0">
-  <meta name="theme-color" content="#090909">
-  <meta name="description" content="Contact ZCM Labs about intelligent devices, Edge AI, custom operating-system platforms, and product engineering.">
-  <meta name="keywords" content="Contact ZCM Labs, product engineering, Edge AI, intelligent devices, Android, AOSP, native software">
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Contact ZCM Labs</title>
+  <meta name="description" content="Contact ZCM Labs with questions about DRISHTI Band or launch updates.">
   <link rel="canonical" href="https://zcmlabs.in/contact.html">
-  <title>Contact Us | ZCM Labs</title>
-  <style>
-    :root {
-      color-scheme: dark;
-      --bg: #090909;
-      --surface: #111111;
-      --surface-raised: #171717;
-      --text: #f4f4f4;
-      --muted: #b7b7b7;
-      --subtle: #858585;
-      --line: #2b2b2b;
-      --red: #e32636;
-      --red-bright: #ff4654;
-      --max-width: 1160px;
-    }
-
-    *, *::before, *::after { box-sizing: border-box; }
-
-    html {
-      scroll-behavior: smooth;
-      scroll-padding-top: 96px;
-    }
-
-    body {
-      margin: 0;
-      background: var(--bg);
-      color: var(--text);
-      font-family: Inter, ui-sans-serif, system-ui, -apple-system, BlinkMacSystemFont, "Segoe UI", sans-serif;
-      line-height: 1.6;
-      -webkit-font-smoothing: antialiased;
-      text-rendering: optimizeLegibility;
-    }
-
-    a { color: inherit; text-decoration: none; }
-    a:focus-visible { outline: 2px solid var(--red-bright); outline-offset: 4px; }
-    svg { display: block; max-width: 100%; }
-
-    .skip-link {
-      position: absolute;
-      top: -48px;
-      left: 16px;
-      z-index: 1000;
-      padding: 10px 14px;
-      background: var(--red);
-      color: white;
-      border-radius: 6px;
-    }
-    .skip-link:focus { top: 12px; }
-
-    .container {
-      width: min(var(--max-width), calc(100% - 48px));
-      margin-inline: auto;
-    }
-
-    .site-header {
-      position: sticky;
-      top: 0;
-      z-index: 100;
-      background: rgba(9, 9, 9, .88);
-      border-bottom: 1px solid rgba(255, 255, 255, .08);
-      backdrop-filter: blur(16px);
-    }
-
-    .header-row {
-      min-height: 78px;
-      display: flex;
-      align-items: center;
-      justify-content: space-between;
-      gap: 24px;
-    }
-
-    .brand {
-      display: inline-flex;
-      align-items: center;
-      gap: 11px;
-      flex-shrink: 0;
-      font-size: 1.15rem;
-      font-weight: 750;
-      letter-spacing: -.045em;
-    }
-
-    .brand-mark {
-      display: grid;
-      width: 36px;
-      height: 36px;
-      place-items: center;
-      border-radius: 8px;
-      background: var(--red);
-      box-shadow: 0 0 28px rgba(227, 38, 54, .18);
-    }
-    .brand-mark svg { width: 23px; height: 23px; }
-
-    .nav-list {
-      display: flex;
-      align-items: center;
-      gap: clamp(18px, 3vw, 34px);
-      margin: 0;
-      padding: 0;
-      list-style: none;
-    }
-
-    .nav-list a {
-      color: #c4c4c4;
-      font-size: .91rem;
-      transition: color .2s ease;
-    }
-    .nav-list a:hover,
-    .nav-list a[aria-current="page"] { color: var(--red-bright); }
-
-    .nav-list .nav-contact {
-      display: inline-flex;
-      align-items: center;
-      min-height: 40px;
-      padding: 0 15px;
-      border: 1px solid #444;
-      border-radius: 7px;
-      color: var(--text);
-    }
-    .nav-list .nav-contact:hover {
-      border-color: var(--red);
-      color: white;
-      background: rgba(227, 38, 54, .08);
-    }
-
-    .section { padding: 76px 0; }
-    .hero {
-      position: relative;
-      overflow: hidden;
-      padding: clamp(76px, 10vw, 128px) 0 76px;
-      isolation: isolate;
-    }
-    .hero::before {
-      content: "";
-      position: absolute;
-      z-index: -1;
-      width: 620px;
-      height: 620px;
-      top: -310px;
-      right: -210px;
-      border-radius: 50%;
-      background: radial-gradient(circle, rgba(227, 38, 54, .17), rgba(227, 38, 54, 0) 68%);
-      pointer-events: none;
-    }
-
-    .eyebrow, .section-kicker {
-      display: inline-flex;
-      align-items: center;
-      gap: 10px;
-      margin: 0;
-      color: var(--red-bright);
-      font-size: .76rem;
-      font-weight: 750;
-      letter-spacing: .16em;
-      text-transform: uppercase;
-    }
-    .eyebrow::before, .section-kicker::before {
-      content: "";
-      width: 22px;
-      height: 2px;
-      background: var(--red-bright);
-    }
-
-    h1 {
-      max-width: 800px;
-      margin: 20px 0 22px;
-      font-size: clamp(2.8rem, 7vw, 5.4rem);
-      line-height: 1.02;
-      letter-spacing: -.07em;
-      font-weight: 790;
-    }
-
-    .hero-copy {
-      max-width: 700px;
-      margin: 0;
-      color: var(--muted);
-      font-size: clamp(1rem, 1.8vw, 1.12rem);
-      line-height: 1.85;
-      white-space: pre-line;
-    }
-
-    .rule {
-      width: 100%;
-      height: 1px;
-      margin: 0;
-      border: 0;
-      background: var(--line);
-    }
-
-    .contact-shell { padding-top: 4px; }
-    .section-heading {
-      margin: 0 0 28px;
-      font-size: clamp(1.8rem, 4vw, 2.6rem);
-      line-height: 1.1;
-      letter-spacing: -.055em;
-    }
-
-    .contact-methods {
-      padding: 28px;
-      border: 1px solid var(--line);
-      border-radius: 14px;
-      background: linear-gradient(145deg, rgba(255,255,255,.045), rgba(255,255,255,.012));
-    }
-
-    .social-icons {
-      display: flex;
-      flex-wrap: wrap;
-      gap: 12px;
-    }
-
-    .icon-link {
-      display: inline-flex;
-      min-height: 44px;
-      align-items: center;
-      justify-content: center;
-      padding: 0 17px;
-      border: 1px solid #393939;
-      border-radius: 7px;
-      background: #141414;
-      color: #d5d5d5;
-      font-size: .9rem;
-      font-weight: 650;
-      transition: color .2s ease, border-color .2s ease, background .2s ease, transform .2s ease;
-    }
-    .icon-link:hover {
-      transform: translateY(-2px);
-      border-color: var(--red);
-      background: rgba(227, 38, 54, .09);
-      color: white;
-    }
-    .icon-link.gmail { border-color: rgba(227, 38, 54, .4); }
-    .icon-mark { display: inline-block; }
-
-    .site-footer {
-      padding: 28px 0;
-      border-top: 1px solid var(--line);
-      background: #090909;
-    }
-    .footer-row {
-      display: flex;
-      align-items: center;
-      justify-content: space-between;
-      gap: 20px;
-    }
-    .footer-tagline {
-      margin: 0;
-      color: #a8a8a8;
-      font-size: .84rem;
-    }
-    .footer-copy {
-      margin: 0;
-      color: var(--subtle);
-      font-size: .82rem;
-      text-align: right;
-    }
-
-    @media (max-width: 850px) {
-      .footer-row { align-items: flex-start; flex-direction: column; }
-      .footer-copy { text-align: left; }
-    }
-
-    @media (max-width: 620px) {
-      .container { width: min(100% - 32px, var(--max-width)); }
-      .header-row { min-height: 70px; gap: 12px; }
-      .brand { font-size: 1.02rem; gap: 8px; }
-      .brand-mark { width: 32px; height: 32px; }
-      .nav-list { gap: 14px; }
-      .nav-list a { font-size: .82rem; }
-      .nav-list .nav-contact { min-height: 36px; padding: 0 10px; }
-      .hero { padding-top: 72px; }
-      .hero-copy { font-size: .98rem; }
-      .section { padding: 58px 0; }
-      .social-icons { gap: 9px; }
-      .icon-link { min-height: 42px; padding: 0 13px; font-size: .84rem; }
-      .contact-methods { padding: 20px; }
-      .footer-row { gap: 10px; }
-    }
-
-    @media (max-width: 390px) {
-      .header-row { align-items: flex-start; flex-direction: column; padding: 14px 0; }
-      .nav-list { width: 100%; justify-content: space-between; }
-      .nav-list a { font-size: .8rem; }
-    }
-
-    @media (prefers-reduced-motion: reduce) {
-      *, *::before, *::after {
-        scroll-behavior: auto !important;
-        transition-duration: .01ms !important;
-      }
-    }
-  </style>
+  <meta property="og:type" content="website">
+  <meta property="og:title" content="Contact ZCM Labs">
+  <meta property="og:description" content="Contact ZCM Labs with questions about DRISHTI Band or launch updates.">
+  <meta property="og:url" content="https://zcmlabs.in/contact.html">
+  <meta property="og:image" content="https://zcmlabs.in/assets/drishti/photos/perspective.webp">
+  <meta property="og:image:alt" content="Three-quarter view of amber glasses with detachable graphite bands">
+  <meta name="twitter:card" content="summary_large_image">
+  <link rel="icon" href="/assets/drishti/icon.svg">
+  <link rel="stylesheet" href="/assets/css/style.css">
+  <noscript><style>.menu, .controls, #gallery, nav a[href="/#gallery"] { display: none; } header { flex-wrap: wrap; } header nav#navigation { display: flex; position: static; flex-direction: row; gap: 20px; background: none; padding: 0; }</style></noscript>
+  <script defer src="/assets/drishti/media.js"></script>
+  <script defer src="/assets/drishti/site.js"></script>
 </head>
-<body>
-  <a class="skip-link" href="#main-content">Skip to content</a>
-
-  <header class="site-header">
-    <div class="container header-row">
-      <a class="brand" href="index.html" aria-label="ZCM Labs home">
-        <span class="brand-mark" aria-hidden="true">
-          <svg viewBox="0 0 24 24" fill="none">
-            <path d="M4 6.5h16L8 17.5h12" stroke="currentColor" stroke-width="2.1" stroke-linecap="round" stroke-linejoin="round"/>
-            <path d="M4 17.5h2.2" stroke="currentColor" stroke-width="2.1" stroke-linecap="round"/>
-          </svg>
-        </span>
-        <span>ZCM Labs</span>
-      </a>
-
-      <nav aria-label="Primary navigation">
-        <ul class="nav-list">
-          <li><a href="index.html">Home</a></li>
-          <li><a href="index.html#featured-project">Projects</a></li>
-          <li><a class="nav-contact" href="contact.html" aria-current="page">Contact Us</a></li>
-        </ul>
-      </nav>
-    </div>
+<body id="home">
+  <a class="skip" href="#main-content">Skip to content</a>
+  <header class="wrap">
+    <a class="brand" href="/">ZCM Labs</a>
+    <button class="menu round" aria-expanded="false" aria-controls="navigation" aria-label="Menu"><svg aria-hidden="true" width="24" height="24" viewBox="0 0 24 24"><path d="M3 8h18M3 16h18"/></svg></button>
+    <nav id="navigation" aria-label="Main">
+      <a href="/#overview">Overview</a>
+      <a href="/#gallery">Gallery</a>
+      <a href="/contact.html" aria-current="page">Contact</a>
+    </nav>
+    <a class="pill interest" href="mailto:hello@zcmlabs.in?subject=DRISHTI%20Band%20interest">Show interest</a>
   </header>
-
   <main id="main-content">
-    <section class="section hero">
-      <div class="container">
-        <span class="eyebrow">Contact</span>
-        <h1>Talk to the platform team</h1>
-        <p class="hero-copy">
-          Have an idea for an intelligent device, an Edge AI application, or a 
-          custom operating-system platform? Tell us what you're exploring, 
-          what you want to build, and the problem you're trying to solve. 1 Step away</p>
+    <section class="wrap hero" id="overview">
+      <div>
+        <p class="label">Drishti Band <span>/</span> In development</p>
+        <h1>Contact<br>ZCM Labs</h1>
       </div>
-
-              <div class="contact-methods">
-          <div class="social-icons" aria-label="Social links">
-            <a href="https://www.linkedin.com/company/zcmlabs/" target="_blank" rel="noopener noreferrer" aria-label="LinkedIn" class="icon-link linkedin">
-              <span class="icon-mark">LinkedIn</span>
-            </a>
-            <a href="https://github.com/zcmlabs" target="_blank" rel="noopener noreferrer" aria-label="GitHub" class="icon-link github">
-              <span class="icon-mark">GitHub</span>
-            </a>
-            <a href="mailto:hello@zcmlabs.in" aria-label="Email hello@zcmlabs.in" class="icon-link gmail">
-              <span class="icon-mark">Email</span>
-            </a>
-            <a href="https://x.com/YOUR_TWITTER_HANDLE" target="_blank" rel="noopener noreferrer" aria-label="Twitter" class="icon-link twitter">
-              <span class="icon-mark">Twitter</span>
-            </a>
-            <a href="https://www.reddit.com/user/YOUR_REDDIT_HANDLE" target="_blank" rel="noopener noreferrer" aria-label="Reddit" class="icon-link reddit">
-              <span class="icon-mark">Reddit</span>
-            </a>
-          </div>
-        </div>
-
+      <div class="product">
+        <noscript><img src="/assets/drishti/photos/perspective.webp" alt="Amber glasses with detachable audio bands"></noscript>
+      </div>
+      <div>
+        <p class="lead">Have a question about DRISHTI Band? Email us at <a href="mailto:hello@zcmlabs.in">hello@zcmlabs.in</a>.</p>
+        <div class="actions"><a class="pill interest" href="mailto:hello@zcmlabs.in?subject=DRISHTI%20Band%20interest">Show interest</a></div>
+      </div>
     </section>
-
-    <hr class="rule">
-
   </main>
-
-  <footer class="site-footer">
-    <div class="container footer-row">
-      <p class="footer-tagline">Your 1-stop lab for edge devices, AOSP and Android native engineering challenges.</p>
-      <p class="footer-copy">&copy; 2026 zcmlabs. All rights reserved.</p>
+  <footer>
+    <div class="wrap">
+      <div class="row">
+        <strong>ZCM Labs</strong>
+        <a href="/contact.html">Contact</a>
+        <a href="/#privacy">Privacy</a>
+        <span>© 2026 ZCM Labs</span>
+      </div>
     </div>
   </footer>
 </body>
